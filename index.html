@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Miguel Angel Santivañez López — Portfolio</title>
+<meta name="description" content="Urbanism, architecture, landscape and research by Miguel Angel Santivañez López.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="site-nav">
+  <div class="wrap">
+    <a class="nav-mark" href="index.html">M<span>·</span>S<span>·</span>L</a>
+    <ul class="nav-links">
+      <li><a href="index.html" aria-current="page">Home</a></li>
+      <li><a href="work.html">Work</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="hero-eyebrow">Lima — New York · Design &amp; research</p>
+    <h1>Miguel Angel<br><span class="name-surname">Santivañez López</span></h1>
+    <p class="hero-sub">Urban designer and researcher working across four registers — urbanism, architecture, landscape, and research — on rivers, coasts, housing, and public space in Peru and the United States.</p>
+    <div class="hero-legend">
+      <span class="chip cat-U"><span class="dot"></span>Urbanism</span>
+      <span class="chip cat-A"><span class="dot"></span>Architecture</span>
+      <span class="chip cat-L"><span class="dot"></span>Landscape</span>
+      <span class="chip cat-R"><span class="dot"></span>Research</span>
+    </div>
+  </div>
+</header>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track" id="marquee-track"></div>
+</div>
+
+<main class="wrap">
+  <div class="section-head">
+    <h2>Selected work</h2>
+    <a class="see-all" href="work.html">View all projects &rarr;</a>
+  </div>
+  <div class="grid" id="featured-grid"></div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Miguel Angel Santivañez López</span>
+    <span><a href="https://www.linkedin.com/in/miguel-angel-santivanez-lopez/" target="_blank" rel="noopener">LinkedIn</a> · <a href="about.html">About &amp; CV</a></span>
+  </div>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script>
+  // duplicate the cover images to create a seamless marquee loop
+  document.addEventListener("DOMContentLoaded", () => {
+    const track = document.getElementById("marquee-track");
+    const imgs = PROJECTS.map(p => `<img src="${p.cover}" alt="">`).join("");
+    track.innerHTML = imgs + imgs;
+  });
+</script>
+</body>
+</html>
