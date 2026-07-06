@@ -155,6 +155,24 @@ const PROJECTS = [
     ]
   },
   {
+    slug: "la-cuenca-ensena",
+    title: "La Cuenca Enseña",
+    category: "U",
+    year: "2026",
+    location: "Tijuana, Mexico & San Diego, USA",
+    program: "GSAPP Urban Design Earth Studio",
+    role: "Collective project, academic",
+    credits: "Daniela Monroy, Samantha Nowak, Mason Rape",
+    cover: "images/cuenca-1.jpg",
+    images: ["images/cuenca-1.jpg", "images/cuenca-2.jpg", "images/cuenca-3.jpg", "images/cuenca-4.jpg"],
+    summary: "A binational landscape classroom along the Tijuana River Watershed that turns environmental education into a tool for restoration, stewardship, and cross-border collaboration.",
+    description: [
+      "La Cuenca Enseña is a binational landscape classroom between San Diego and Tijuana that reimagines environmental education as a tool for ecological restoration, community stewardship, and cross-border collaboration within the Tijuana River Watershed.",
+      "Rather than limiting learning to enclosed classrooms, the project transforms the arroyo, canyon, estuary, and coast into spaces for public education, environmental monitoring, and collective action. Focusing initially on the Arroyo Alamar, the proposal responds to threats such as industrial expansion, toxic runoff, habitat loss, and ecological fragmentation.",
+      "Through strategies of regeneration, connection, and activation, the project introduces ecological buffers, restored tributaries, pedestrian networks, field stations, bridges, and outdoor classrooms that reconnect communities with the watershed. By learning directly from water systems, native ecologies, and restoration practices, students and communities become active participants in caring for the landscape."
+    ]
+  },
+  {
     slug: "marshkeeper-land",
     title: "Marshkeeper Land",
     category: "U",
